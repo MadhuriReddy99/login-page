@@ -7,8 +7,6 @@ body {
     align-items: center;
     margin: 0;
 }
-
-/* Glassmorphism container */
 .login-container {
     width: 320px;
     padding: 30px;
@@ -23,8 +21,6 @@ body {
 h2 {
     margin-bottom: 20px;
 }
-
-/* Input fields */
 input {
     width: 100%;
     padding: 12px;
@@ -34,13 +30,9 @@ input {
     outline: none;
     font-size: 14px;
 }
-
-/* Focus effect */
 input:focus {
     box-shadow: 0 0 5px #fff;
 }
-
-/* Button styling */
 button {
     width: 100%;
     padding: 12px;
@@ -53,14 +45,10 @@ button {
     cursor: pointer;
     transition: 0.3s;
 }
-
-/* Hover effect */
 button:hover {
     background: #ff4f9a;
     transform: scale(1.05);
 }
-
-/* Error message */
 #error-msg {
     margin-top: 10px;
     color: #ffcccc;
